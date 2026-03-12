@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>旅遊即時助手</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 頂部狀態列 -->
+  <header class="top-bar">
+    <div class="status-left">
+      <span id="location">📍 載入中...</span>
+      <span id="weather">☀️ --°C</span>
+    </div>
+    <div class="status-right">
+      <span id="time">🕐 --:--</span>
+      <span id="exchange">💱 載入中...</span>
+    </div>
+  </header>
+
+  <!-- 日期切換列 -->
+  <nav class="day-selector">
+    <button id="prev-day" class="nav-arrow">◀</button>
+    <div id="day-buttons" class="day-buttons"></div>
+    <button id="next-day" class="nav-arrow">▶</button>
+  </nav>
+
+  <!-- 主要內容區 -->
+  <main id="main-content" class="main-content">
+    <!-- 行程列表會動態插入這裡 -->
+  </main>
+
+  <script src="itinerary.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
